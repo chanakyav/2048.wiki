@@ -1,0 +1,6 @@
+# Frontend Routes
+
+* `/`
+ * `splash` 
+* `menu`
+ 
