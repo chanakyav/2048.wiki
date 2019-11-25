@@ -9,4 +9,4 @@ Welcome to the 2048 wiki!
 + [Backend Routes](backend-routes)
 + [Frontend Routes](frontend-routes)
 + [Wireframes](wireframes)
-+ [Architecture and Technologies](architecture-and-technoligies)
++ [Architecture and Technologies](architecture-and-technologies)
