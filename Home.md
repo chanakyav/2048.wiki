@@ -8,3 +8,5 @@ Welcome to the 2048 wiki!
 + [Database Schema](database-schema)
 + [Backend Routes](backend-routes)
 + [Frontend Routes](frontend-routes)
++ [Wireframes](wireframes)
++ [Technologies, Libraries, APIs)()
