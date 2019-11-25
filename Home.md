@@ -9,4 +9,4 @@ Welcome to the 2048 wiki!
 + [Backend Routes](backend-routes)
 + [Frontend Routes](frontend-routes)
 + [Wireframes](wireframes)
-+ [Technologies, Libraries, APIs)(https://github.com/chanakyav/2048/wiki/Technologies,-Libraries,-APIs)
++ [Technologies, Libraries, APIs](Technologies,-Libraries,-APIs)
