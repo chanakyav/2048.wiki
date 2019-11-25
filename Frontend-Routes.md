@@ -1,6 +1,6 @@
 # Frontend Routes
 
 * `/`
- * `splash` 
+  * `splash` 
 * `menu`
  
