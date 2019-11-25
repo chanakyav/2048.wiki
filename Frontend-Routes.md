@@ -2,5 +2,5 @@
 
 * `/`
   * `splash` 
-* `menu`
+* `/menu`
  
