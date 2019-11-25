@@ -1,7 +1,7 @@
 # Backend Routes
 
 ## HTML
-* `GET /` - Renders the my page with game 
+* `GET /` - Renders the page with game 
 
 ## API Endpoints
 
